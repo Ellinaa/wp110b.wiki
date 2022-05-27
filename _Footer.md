@@ -1,1 +1,5 @@
 本網誌修改自維基百科・使用[CC-BY-SA](https://zh.wikipedia.org/wiki/Wikipedia:CC_BY-SA_3.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC)授權
+
+參考網站 :
+[菜鸟教程](https://www.runoob.com/)
+[w3schools]https://www.w3schools.com/
