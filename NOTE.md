@@ -3,9 +3,9 @@
 [W1](W1) | 2月8日 |
 [W2](W2) | 2月25日 |  
 [W3](W3) | 3月4日 |  
-[W4](W4) | 3月11日 | 1、2
+[W4](W4) | 3月11日 | [1](https://github.com/Ellinaa/wp110b/blob/master/Exercise/EX1.html)、[2](https://github.com/Ellinaa/wp110b/blob/master/Exercise/EX2.html)
 [W5](W5) | 3月18日 |  
-[W6](W6) | 3月25日 | 3、4
+[W6](W6) | 3月25日 | [3](https://github.com/Ellinaa/wp110b/blob/master/Exercise/EX3.html)、[4](https://github.com/Ellinaa/wp110b/blob/master/Exercise/EX4.html)
 [W7](W7) | 4月1日 |  
 [W8](W8) | 4月8日 |  
 [W9](W9) | 4月15日 | 5
