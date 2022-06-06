@@ -6,4 +6,4 @@
 
 [w3schools](https://www.w3schools.com/)
 
-[上課影片](https://www.facebook.com/groups/266037214366597/search?q=%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88&filters=eyJycF9jaHJvbm9fc29ydDowIjoie1wibmFtZVwiOlwiY2hyb25vc29ydFwiLFwiYXJnc1wiOlwiXCJ9In0%3D)
+[上課直播](https://www.facebook.com/groups/266037214366597/search?q=%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88&filters=eyJycF9jaHJvbm9fc29ydDowIjoie1wibmFtZVwiOlwiY2hyb25vc29ydFwiLFwiYXJnc1wiOlwiXCJ9In0%3D)
