@@ -13,7 +13,7 @@
 [W11](W11) | 4月29日 |  
 [W12](W12) | 5月6日 | [6](https://github.com/Ellinaa/wp110b/blob/master/Exercise/EX6.js)
 [W13](W13) | 5月13日 |  
-[W14](W14) | 5月20日 | [7]()
+[W14](W14) | 5月20日 | [7](https://github.com/Ellinaa/wp110b/blob/master/Exercise/EX7.js)
 [W15](W15) | 5月27日 |  
 [W16](W16) | 6月3日 |
 [W17](W17) | 6月10日 |  
