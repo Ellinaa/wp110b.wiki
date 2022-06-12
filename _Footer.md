@@ -8,4 +8,4 @@
 
 [上課直播](https://www.facebook.com/groups/266037214366597/search?q=%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88&filters=eyJycF9jaHJvbm9fc29ydDowIjoie1wibmFtZVwiOlwiY2hyb25vc29ydFwiLFwiYXJnc1wiOlwiXCJ9In0%3D)
 
-[教授的網站](https://kinmen6.com/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E8%AA%B2%E7%A8%8B/%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88/README.md)
+[教授的網站](https://kinmen6.com/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/)
