@@ -8,7 +8,7 @@
 [W6](W6) | 3月25日 | [3](https://github.com/Ellinaa/wp110b/blob/master/Exercise/EX3.html)、[4](https://github.com/Ellinaa/wp110b/blob/master/Exercise/EX4.html)
 [W7](W7) | 4月1日 |  
 [W8](W8) | 4月8日 |
-[W9](W9) | 4月15日 | [5]()
+[W9](W9) | 4月15日 | [5](https://github.com/Ellinaa/wp110b/tree/master/Exercise/EX5)
 [W10](W10) | 4月22日 |  
 [W11](W11) | 4月29日 |  
 [W12](W12) | 5月6日 | [6]()
